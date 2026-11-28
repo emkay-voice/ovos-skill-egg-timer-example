@@ -1,0 +1,94 @@
+{
+ "emkayBlocks": 1,
+ "title": "Egg timer",
+ "author": "emkay-voice",
+ "description": "A timer: Emkay goes on with other things, and says when the eggs are done.",
+ "langs": [
+  "en-US",
+  "da-DK",
+  "de-DE",
+  "nl-NL",
+  "fr-FR",
+  "es-ES",
+  "it-IT",
+  "pt-BR",
+  "pt-PT",
+  "ca-ES",
+  "gl-ES",
+  "eu-ES"
+ ],
+ "myBlocks": [],
+ "skillId": "ovos-skill-egg-timer-example.emkay-voice",
+ "workspace": {
+  "blocks": {
+   "languageVersion": 0,
+   "blocks": [
+    {
+     "type": "emkay_when_said",
+     "id": "vqvrga+*fs7}PV|u,W2I",
+     "x": 30,
+     "y": 30,
+     "inputs": {
+      "SENTENCES": {
+       "block": {
+        "type": "emkay_sentence",
+        "id": "=!Be;.9#s){SJqFk3?F+",
+        "data": "{\"da-DK\": \"sæt æggeuret\", \"en-US\": \"start the egg timer\", \"de-DE\": \"starte die eieruhr\", \"nl-NL\": \"start de eierwekker\", \"fr-FR\": \"lance le minuteur à œufs\", \"es-ES\": \"pon el temporizador de huevos\", \"it-IT\": \"avvia il timer per le uova\", \"pt-BR\": \"inicie o timer dos ovos\", \"pt-PT\": \"liga o temporizador dos ovos\", \"ca-ES\": \"engega el temporitzador dels ous\", \"gl-ES\": \"pon o temporizador dos ovos\", \"eu-ES\": \"abiarazi arrautza-tenporizadorea\"}",
+        "fields": {
+         "TEXT": "hello"
+        },
+        "next": {
+         "block": {
+          "type": "emkay_sentence",
+          "id": "]awM;-cM;`/!nvV`pQ?L",
+          "data": "{\"da-DK\": \"jeg koger æg\", \"en-US\": \"i am boiling eggs\", \"de-DE\": \"ich koche eier\", \"nl-NL\": \"ik kook eieren\", \"fr-FR\": \"je fais cuire des œufs\", \"es-ES\": \"estoy cociendo huevos\", \"it-IT\": \"sto bollendo le uova\", \"pt-BR\": \"estou cozinhando ovos\", \"pt-PT\": \"estou a cozer ovos\", \"ca-ES\": \"estic bullint ous\", \"gl-ES\": \"estou a cocer ovos\", \"eu-ES\": \"arrautzak egosten ari naiz\"}",
+          "fields": {
+           "TEXT": "hello"
+          }
+         }
+        }
+       }
+      },
+      "DO": {
+       "block": {
+        "type": "emkay_say",
+        "id": "z|(!AEZ-BbR+*F1cf4ve",
+        "data": "{\"da-DK\": \"Okay, jeg siger til om fem minutter.\", \"en-US\": \"Okay, I'll tell you in five minutes.\", \"de-DE\": \"Okay, ich sage dir in fünf Minuten Bescheid.\", \"nl-NL\": \"Oké, ik zeg het je over vijf minuten.\", \"fr-FR\": \"D'accord, je te préviens dans cinq minutes.\", \"es-ES\": \"Vale, te aviso en cinco minutos.\", \"it-IT\": \"Va bene, ti avviso tra cinque minuti.\", \"pt-BR\": \"Certo, eu te aviso em cinco minutos.\", \"pt-PT\": \"Está bem, aviso-te daqui a cinco minutos.\", \"ca-ES\": \"D'acord, t'aviso d'aquí a cinc minuts.\", \"gl-ES\": \"Vale, aviso dentro de cinco minutos.\", \"eu-ES\": \"Ados, bost minutu barru abisatuko dizut.\"}",
+        "fields": {
+         "TEXT": "Hello!"
+        },
+        "next": {
+         "block": {
+          "type": "emkay_in_minutes",
+          "id": "sZ|D?DNn#9gFAj%KUOV1",
+          "inputs": {
+           "MINUTES": {
+            "shadow": {
+             "type": "math_number",
+             "id": "b{Vy3{;D1^rm(v1IloRY",
+             "fields": {
+              "NUM": 5
+             }
+            }
+           },
+           "DO": {
+            "block": {
+             "type": "emkay_say",
+             "id": "pVS;LZ+9AA;Pvq2#wpKv",
+             "data": "{\"da-DK\": \"Æggene er færdige!\", \"en-US\": \"The eggs are done!\", \"de-DE\": \"Die Eier sind fertig!\", \"nl-NL\": \"De eieren zijn klaar!\", \"fr-FR\": \"Les œufs sont prêts !\", \"es-ES\": \"¡Los huevos están listos!\", \"it-IT\": \"Le uova sono pronte!\", \"pt-BR\": \"Os ovos estão prontos!\", \"pt-PT\": \"Os ovos estão prontos!\", \"ca-ES\": \"Els ous ja estan fets!\", \"gl-ES\": \"Os ovos están feitos!\", \"eu-ES\": \"Arrautzak prest daude!\"}",
+             "fields": {
+              "TEXT": "Hello!"
+             }
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   ]
+  }
+ }
+}

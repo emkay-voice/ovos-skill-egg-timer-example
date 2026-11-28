@@ -1,0 +1,7 @@
+{
+  "name": "Egg timer",
+  "description": "A timer: Emkay goes on with other things, and says when the eggs are done.",
+  "examples": [
+    "avvia il timer per le uova"
+  ]
+}
