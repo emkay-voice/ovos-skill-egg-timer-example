@@ -26,4 +26,4 @@ Icon = "https://raw.githubusercontent.com/emkay-voice/ovos-skill-egg-timer-examp
 packages = ["ovos_skill_egg_timer_example"]
 
 [tool.setuptools.package-data]
-ovos_skill_egg_timer_example = ["locale/**/*"]
+ovos_skill_egg_timer_example = ["locale/**/*", "media/*", "faces/*", "*.json"]
