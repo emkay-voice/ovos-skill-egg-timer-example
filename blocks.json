@@ -55,22 +55,74 @@
         },
         "next": {
          "block": {
-          "type": "emkay_in_minutes",
+          "type": "emkay_show_countdown",
+          "fields": {
+           "UNIT": "60"
+          },
           "inputs": {
-           "MINUTES": {
+           "AMOUNT": {
             "shadow": {
              "type": "math_number",
              "fields": {
               "NUM": 5
              }
             }
-           },
-           "DO": {
-            "block": {
-             "type": "emkay_say",
-             "data": "{\"da-DK\": \"Æggene er færdige!\", \"en-US\": \"The eggs are done!\", \"de-DE\": \"Die Eier sind fertig!\", \"nl-NL\": \"De eieren zijn klaar!\", \"fr-FR\": \"Les œufs sont prêts !\", \"es-ES\": \"¡Los huevos están listos!\", \"it-IT\": \"Le uova sono pronte!\", \"pt-BR\": \"Os ovos estão prontos!\", \"pt-PT\": \"Os ovos estão prontos!\", \"ca-ES\": \"Els ous ja estan fets!\", \"gl-ES\": \"Os ovos están feitos!\", \"eu-ES\": \"Arrautzak prest daude!\"}",
-             "fields": {
-              "TEXT": "Hello!"
+           }
+          },
+          "next": {
+           "block": {
+            "type": "emkay_in_minutes",
+            "inputs": {
+             "MINUTES": {
+              "shadow": {
+               "type": "math_number",
+               "fields": {
+                "NUM": 5
+               }
+              }
+             },
+             "DO": {
+              "block": {
+               "type": "emkay_face_expression",
+               "fields": {
+                "NAME": "surprised"
+               },
+               "inputs": {
+                "SECS": {
+                 "shadow": {
+                  "type": "math_number",
+                  "fields": {
+                   "NUM": 2
+                  }
+                 }
+                }
+               },
+               "next": {
+                "block": {
+                 "type": "emkay_page",
+                 "inputs": {
+                  "PARTS": {
+                   "block": {
+                    "type": "emkay_page_heading",
+                    "data": "{\"da-DK\": \"Æggene er færdige! 🥚\", \"en-US\": \"The eggs are done! 🥚\", \"de-DE\": \"Die Eier sind fertig! 🥚\", \"nl-NL\": \"De eieren zijn klaar! 🥚\", \"fr-FR\": \"Les œufs sont prêts ! 🥚\", \"es-ES\": \"¡Los huevos están listos! 🥚\", \"it-IT\": \"Le uova sono pronte! 🥚\", \"pt-BR\": \"Os ovos estão prontos! 🥚\", \"pt-PT\": \"Os ovos estão prontos! 🥚\", \"ca-ES\": \"Els ous ja estan fets! 🥚\", \"gl-ES\": \"Os ovos están feitos! 🥚\", \"eu-ES\": \"Arrautzak prest daude! 🥚\"}",
+                    "fields": {
+                     "TEXT": "The eggs are done! 🥚"
+                    }
+                   }
+                  }
+                 },
+                 "next": {
+                  "block": {
+                   "type": "emkay_say",
+                   "data": "{\"da-DK\": \"Æggene er færdige!\", \"en-US\": \"The eggs are done!\", \"de-DE\": \"Die Eier sind fertig!\", \"nl-NL\": \"De eieren zijn klaar!\", \"fr-FR\": \"Les œufs sont prêts !\", \"es-ES\": \"¡Los huevos están listos!\", \"it-IT\": \"Le uova sono pronte!\", \"pt-BR\": \"Os ovos estão prontos!\", \"pt-PT\": \"Os ovos estão prontos!\", \"ca-ES\": \"Els ous ja estan fets!\", \"gl-ES\": \"Os ovos están feitos!\", \"eu-ES\": \"Arrautzak prest daude!\"}",
+                   "fields": {
+                    "TEXT": "Hello!"
+                   }
+                  }
+                 }
+                }
+               }
+              }
              }
             }
            }
